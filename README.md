@@ -37,7 +37,7 @@ Make sure the required libraries are installed before compiling.
 
 ### Wiring Diagram
 
-[Click here](Snake_Game.png)
+[![Snake Game](Snake_Game.png)](Snake_Game.png)
 
 Note: **Wokwi does not have a singular MAX7219 LED Matrix, instead, at time of creation, there was only a 4 daisy-chained LED Matrix. So, to preserve original play, the rest of the 3 extra matrices are illuminated to mark a boundary. Also, since Wokwi does not have a transistor or diode at the time, which are in the physical build for sound amplification, the wiring diagram does not include the sound amplification wiring & feature.**
 Extra note: **The 4 daisy-chained MAX7219 LED Matrix in the Wiring Diagram does not include labels of the pins VCC, GND, CLK, CS, or DIN, so it is recommended you open the simulation of the Snake Game in Wokwi and hover over the pins so you can see their labels.**
