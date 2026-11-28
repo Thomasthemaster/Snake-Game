@@ -43,7 +43,7 @@ Note: **Wokwi does not have a singular MAX7219 LED Matrix, instead, at time of c
 Extra note: **The 4 daisy-chained MAX7219 LED Matrix in the Wiring Diagram does not include labels of the pins VCC, GND, CLK, CS, or DIN, so it is recommended you open the simulation of the Snake Game in Wokwi and hover over the pins so you can see their labels.**
 
 A Wire Pinout Table has been also been made for ease of creating this project yourself:
-🔌 Wiring Pinout
+## 🔌 Wiring Pinout
 
 | Component | Arduino Nano Pin | Notes |
 | :--- | :--- | :--- |
