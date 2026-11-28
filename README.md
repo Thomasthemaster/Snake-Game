@@ -25,7 +25,7 @@ The snake starts off in the same position and direction. You use the joystick to
 1. Install the Arduino IDE.
 2. Install the **LedControl** library (version 1.0.6 used).
 3. Install the **LiquidCrystal_I2C** library (version 2.0.0 used).
-4. Connect the components according to the wiring diagram and pinout table.
+4. Connect the components according to the wiring diagram (or the simulation, which is easier to read) and pinout table.
 5. Open `Snake_Game_LED_Matrix_MAX7219.ino`.
 6. Select Arduino Nano (or other, but you'd have to change the wiring for the pins) as the board and upload the sketch.
 
@@ -40,6 +40,7 @@ Make sure the required libraries are installed before compiling.
 [Click here](Snake_Game.png)
 
 Note: **Wokwi does not have a singular MAX7219 LED Matrix, instead, at time of creation, there was only a 4 daisy-chained LED Matrix. So, to preserve original play, the rest of the 3 extra matrices are illuminated to mark a boundary. Also, since Wokwi does not have a transistor or diode at the time, which are in the physical build for sound amplification, the wiring diagram does not include the sound amplification wiring & feature.**
+Extra note: **The 4 daisy-chained MAX7219 LED Matrix in the Wiring Diagram does not include labels of the pins VCC, GND, CLK, CS, or DIN, so it is recommended you open the simulation of the Snake Game in Wokwi and hover over the pins so you can see their labels.**
 
 A Wire Pinout Table has been also been made for ease of creating this project yourself:
 🔌 Wiring Pinout
@@ -77,6 +78,11 @@ Below is the schematic generated in Tinkercad:
 *Schematic coming soon*
 
 ---
+
+### 🕹️ Wokwi Simulation
+
+[Click here to open the simulation](https://wokwi.com/projects/481957444007571457)
+
 ## 🖼️ Project Photo
 
 See the project (may have some issues viewing it on desktop):
