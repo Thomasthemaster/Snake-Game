@@ -87,7 +87,7 @@ Below is the schematic generated in Tinkercad:
 
 See the project (may have some issues viewing it on desktop):
 
-[Click here](Snake_Game_Image.png)
+[![Snake Game](Snake_Game_Image.png)](Snake_Game_Image.png)
 
 ## 🎥 Video Demonstration
 
