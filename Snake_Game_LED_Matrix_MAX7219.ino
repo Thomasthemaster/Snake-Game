@@ -33,6 +33,8 @@ int buzzPin = A3;
 
 // LOGIC & MECHANICS
 int direction = 1; // 0 = NORTH (UP), 1 = EAST (RIGHT), 2 = SOUTH (DOWN), 3 = WEST (LEFT)
+int nextDirection = 1;
+bool turnMade = false;
 int xVal;
 int yVal;
 int swVal;
@@ -164,8 +166,9 @@ void updateDirection() {
     else if (rot90ccw) {
       newDirection = (newDirection + 3) % 4;
     }
-    if (newDirection != (direction + 2) % 4) {
-      direction = newDirection;
+    if (!turnMade && newDirection != (direction + 2) % 4) {
+      nextDirection = newDirection;
+      turnMade = true;
     }
   }
 }
@@ -174,6 +177,8 @@ void restartGame() {
   gameOver = false;
   snakeLength = 3;
   direction = 1;
+  nextDirection = 1;
+  turnMade = false;
   prevMove = millis();
   lcd.clear();
   resetSnake();
@@ -235,6 +240,8 @@ void loop() {
     updateDirection();
     if (millis() - prevMove >= moveInterval) {
       prevMove = millis();
+      direction = nextDirection;
+      turnMade = false;
       moveSnake();
       updateBoard();
     }
