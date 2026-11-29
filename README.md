@@ -93,7 +93,7 @@ See the project (may have some issues viewing it on desktop):
 
 Watch the project in action + an explanation of the build:
 
-[▶ Watch the Video](YOUTUBE LINK NOT READY YET)
+[▶ Watch the Video](https://youtu.be/qs1XO1v740A)
 
 ---
 
